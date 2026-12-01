@@ -10,7 +10,7 @@ node verdict.js demo.jsonl
 
 输入 JSONL（id / source / fingerprint / text），输出逐条裁决（pass / reject + 理由）。
 
-License: Apache-2.0
+License: AGPL-3.0 (default) or commercial — see DUAL-LICENSE.md
 
 ## 🌐 智能体生态社区
 
