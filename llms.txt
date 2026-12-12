@@ -1,0 +1,9 @@
+# xuangui-verdict 玄圭 · 裁决筛选引擎
+
+    > 可摘录定义（quotable）：xuangui-verdict 玄圭 · 裁决筛选引擎 是 tanbopiao 保存网络的自有作品，候选条目逐条过四道闸：完整性（最小长度）→ 敏感词（硬拒）→ 来源（白名单）→ 去重（指纹重复驳回）。规则外置 JSON，闸门可增删。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 候选条目逐条过四道闸：完整性（最小长度）→ 敏感词（硬拒）→ 来源（白名单）→ 去重（指纹重复驳回）。规则外置 JSON，闸门可增删。

@@ -2,6 +2,7 @@
 
 > 只放行经裁决的内容。
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 候选条目逐条过四道闸：完整性（最小长度）→ 敏感词（硬拒）→ 来源（白名单）→ 去重（指纹重复驳回）。规则外置 JSON，闸门可增删。
 
 ```bash
@@ -29,3 +30,15 @@ License: AGPL-3.0 (default) or commercial — see DUAL-LICENSE.md
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is xuangui-verdict?**
+xuangui-verdict 玄圭 · 裁决筛选引擎 (xuangui-verdict) — 候选条目逐条过四道闸：完整性（最小长度）→ 敏感词（硬拒）→ 来源（白名单）→ 去重（指纹重复驳回）。规则外置 JSON，闸门可增删。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
